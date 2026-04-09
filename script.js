@@ -26,15 +26,15 @@ const timelineData = [
 
 const galleryData = [
   {
-    src: "../images/gallery-1.jpg",
+    src: "images/gallery-1.jpg",
     alt: "Фото 1",
     comment: "Люблю, когда ты меня так обнимаешь;)",
   },
-  { src: "../images/gallery-2.jpg", alt: "Фото 2", comment: "Сахарная вата" },
-  { src: "../images/gallery-3.jpg", alt: "Фото 3", comment: "Валелик" },
-  { src: "../images/gallery-4.jpg", alt: "Фото 4" },
-  { src: "../images/gallery-5.jpg", alt: "Фото 5" },
-  { src: "../images/gallery-6.jpg", alt: "Фото 6" },
+  { src: "images/gallery-2.jpg", alt: "Фото 2", comment: "Сахарная вата" },
+  { src: "images/gallery-3.jpg", alt: "Фото 3", comment: "Валелик" },
+  { src: "images/gallery-4.jpg", alt: "Фото 4" },
+  { src: "images/gallery-5.jpg", alt: "Фото 5" },
+  { src: "images/gallery-6.jpg", alt: "Фото 6" },
 ];
 
 const momentsData = [
@@ -43,10 +43,10 @@ const momentsData = [
     title: "Первое совместное путешествие",
     text: "Мы поехали в Кисловодск — это было наше первое путешествие вместе. Тогда ещё был день рождения у Лили, и всё это сделало поездку особенно тёплой и запоминающейся.",
     images: [
-      "../images/moment-1a.jpg",
-      "../images/moment-1b.jpg",
-      "../images/moment-1c.jpg",
-      "../images/moment-1d.jpg",
+      "images/moment-1a.jpg",
+      "images/moment-1b.jpg",
+      "images/moment-1c.jpg",
+      "images/moment-1d.jpg",
     ],
   },
   {
@@ -54,10 +54,10 @@ const momentsData = [
     title: "Много прогулок",
     text: "Мы много гуляли вместе, и я каждый раз ловила себя на мысли, как сильно мне нравятся эти моменты рядом с тобой.",
     images: [
-      "../images/moment-2a.jpg",
-      "../images/moment-2b.jpg",
-      "../images/moment-2c.jpg",
-      "../images/moment-2d.jpg",
+      "images/moment-2a.jpg",
+      "images/moment-2b.jpg",
+      "images/moment-2c.jpg",
+      "images/moment-2d.jpg",
     ],
   },
   {
@@ -65,11 +65,11 @@ const momentsData = [
     title: "Море и долгая разлука",
     text: "Море было красивым, но без тебя чего-то не хватало… Тогда я особенно поняла, как сильно скучаю по тебе.",
     images: [
-      "../images/moment-3a.jpg",
-      "../images/moment-3b.jpg",
-      "../images/moment-3c.jpg",
-      "../images/moment-3d.jpg",
-      "../images/moment-3g.jpg",
+      "images/moment-3a.jpg",
+      "images/moment-3b.jpg",
+      "images/moment-3c.jpg",
+      "images/moment-3d.jpg",
+      "images/moment-3g.jpg",
     ],
   },
   {
@@ -82,17 +82,17 @@ const momentsData = [
     date: "Декабрь 2024",
     title: "Дни рождения",
     text: "Эти дни рождения мы провели вдвоём — тихо, уютно и очень по-нашему. Это было особенное время только для нас.",
-    images: ["../images/moment-5a.jpg", "../images/moment-5b.jpg"],
+    images: ["images/moment-5a.jpg", "images/moment-5b.jpg"],
   },
   {
     date: "Февраль 2025",
     title: "Зимняя поездка в Кисловодск",
     text: "Это было невероятно красиво… Я впервые увидела Эльбрус целиком именно рядом с тобой. Мы много смеялись, и я была по-настоящему счастлива.",
     images: [
-      "../images/moment-6a.jpg",
-      "../images/moment-6b.jpg",
-      "../images/moment-6c.jpg",
-      "../images/moment-6d.jpg",
+      "images/moment-6a.jpg",
+      "images/moment-6b.jpg",
+      "images/moment-6c.jpg",
+      "images/moment-6d.jpg",
     ],
   },
   {
@@ -100,11 +100,11 @@ const momentsData = [
     title: "1 год вместе",
     text: "Целый год вместе… Мы много гуляли, впервые побывали в Японском саду — тогда всё было таким красивым, как и наши чувства.",
     images: [
-      "../images/moment-7a.jpg",
-      "../images/moment-7h.jpg",
-      "../images/moment-7c.jpg",
-      "../images/moment-7j.jpg",
-      "../images/moment-7b.jpg",
+      "images/moment-7a.jpg",
+      "images/moment-7h.jpg",
+      "images/moment-7c.jpg",
+      "images/moment-7j.jpg",
+      "images/moment-7b.jpg",
     ],
   },
   {
@@ -112,10 +112,10 @@ const momentsData = [
     title: "Летние прогулки",
     text: "Тёплые дни, долгие прогулки и ты рядом — что может быть лучше?",
     images: [
-      "../images/moment-8a.jpg",
-      "../images/moment-8b.jpg",
-      "../images/moment-8c.jpg",
-      "../images/moment-8d.jpg",
+      "images/moment-8a.jpg",
+      "images/moment-8b.jpg",
+      "images/moment-8c.jpg",
+      "images/moment-8d.jpg",
     ],
   },
   {
@@ -123,10 +123,10 @@ const momentsData = [
     title: "Снова море",
     text: "Ты снова приехал к нам на море. Ты познакомился с папой, и для меня это было очень волнительно.",
     images: [
-      "../images/moment-9a.jpg",
-      "../images/moment-9b.jpg",
-      "../images/moment-9c.jpg",
-      "../images/moment-9d.jpg",
+      "images/moment-9a.jpg",
+      "images/moment-9b.jpg",
+      "images/moment-9c.jpg",
+      "images/moment-9d.jpg",
     ],
   },
   {
