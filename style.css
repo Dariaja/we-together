@@ -188,6 +188,13 @@ button {
   font-size: 14px;
 }
 
+.infinity {
+  font-size: 3em;
+  display: inline-block;
+  transform: translateY(10px);
+  color: var(--accent);
+}
+
 .scroll-hint {
   position: absolute;
   bottom: 28px;
