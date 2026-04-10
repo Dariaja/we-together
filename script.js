@@ -524,3 +524,24 @@ if (!prefersReducedMotion) {
     });
   }
 }
+
+let percent = 0;
+const element = document.getElementById("percent");
+const preloader = document.getElementById("preloader");
+
+const interval = setInterval(() => {
+  percent++;
+  element.textContent = percent + "%";
+
+  if (percent >= 100) {
+    clearInterval(interval);
+
+    // плавное исчезновение
+    preloader.style.transition = "opacity 0.5s ease";
+    preloader.style.opacity = "0";
+
+    setTimeout(() => {
+      preloader.style.display = "none";
+    }, 500);
+  }
+}, 30);

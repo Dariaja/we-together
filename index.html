@@ -12,10 +12,17 @@
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
 
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div id="preloader">
+      <div class="loader-content">
+        <p class="text">Счастье загружается...</p>
+        <p class="percent" id="percent">0%</p>
+      </div>
+    </div>
     <!-- HERO: фон задаётся в style.css (images/hero.jpg) -->
     <header class="hero" id="top">
       <div class="container1">
@@ -127,5 +134,6 @@
     </div>
 
     <script src="script.js"></script>
+    
   </body>
 </html>
